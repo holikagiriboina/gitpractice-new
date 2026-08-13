@@ -1,2 +1,6 @@
 Hello Git
+
 Hello from Developer A
+
+Hello from Developer B
+ developer-b
