@@ -1,3 +1,2 @@
 Hello Git
-Change made by another developer
-My local work
+Hello from Developer B
